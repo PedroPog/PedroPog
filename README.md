@@ -50,9 +50,9 @@ Desenvolvedor **Full Stack** focado em aplicações web com **TypeScript / Angul
 
 <div align="left">
   <a href="https://github.com/PedroPog">
-    <img height="175" src="https://github-readme-stats.vercel.app/api?username=PedroPog&show_icons=true&theme=transparent&include_all_commits=true&count_private=true" alt="GitHub Stats" />
+    <img height="175" src="./profile/stats.svg" alt="GitHub Stats" />
   </a>
   <a href="https://github.com/PedroPog">
-    <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=PedroPog&layout=compact&langs_count=8&theme=transparent" alt="Top Languages" />
+    <img height="175" src="./profile/top-langs.svg" alt="Top Languages" />
   </a>
 </div>
