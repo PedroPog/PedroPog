@@ -36,6 +36,7 @@ Desenvolvedor **Full Stack** focado em aplicações web com **TypeScript / Angul
 
 ### 🚀 Projetos em Destaque
 
+- [**comandou-demo**](https://github.com/PedroPog/comandou-demo) — Demonstração do Comandou, sistema de comandas para restaurantes com salão, cozinha em tempo real, caixa, NFC-e e apps Android (`Java 21` / `Spring Boot 4` + `Angular 21` + `PostgreSQL`) · [▶ ver demonstração](https://pedropog.github.io/comandou-demo/)
 - [**fatec1jd_mate**](https://github.com/PedroPog/fatec1jd_mate) — Portal de estudos com resumos, dúvidas por seção, fórum e material de apoio (`Angular` + `Firebase`)
 - [**agregador_de_investimentos**](https://github.com/PedroPog/agregador_de_investimentos) — API em `Java` / `Spring Boot` com foco em boas práticas e testes unitários
 - [**Avaliacao-forms**](https://github.com/PedroPog/Avaliacao-forms) — Aplicativo Android nativo em `Java` com integração ao Google Forms e `Firebase`
